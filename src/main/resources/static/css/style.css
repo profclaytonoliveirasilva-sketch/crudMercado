@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+
+body {
+	background-color: #f0f2f5;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.card-login {
+	border: none;
+	border-radius: 1rem;
+	width: 100%;
+	max-width: 400px;
+}
+
+.btn-login {
+	padding: 0.8rem;
+	font-weight: bold;
+	border-radius: 0.5rem;
+}
+ .card-cadastro { border-radius: 15px; border: none; }
+ 
+ 
+
